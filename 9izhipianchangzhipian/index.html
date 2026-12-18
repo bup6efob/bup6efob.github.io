@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9i制片厂制片传媒_短片拍摄制作服务_影视广告制片统筹</title>
+<meta name="description" content="9i制片厂制片传媒专注短片拍摄与影视广告制作，提供从创意脚本、导演组搭建、现场制片到剪辑调色的全流程服务，为品牌打造可交付的影像作品。">
+<meta name="keywords" content="9i制片厂制片传媒,制片厂,制片传媒,短片拍摄,影视广告制作,广告片拍摄">
+<link rel="canonical" href="https://www.9i-production.example/">
+<meta property="og:title" content="9i制片厂制片传媒_短片拍摄制作服务_影视广告制片统筹">
+<meta property="og:description" content="9i制片厂制片传媒专注短片拍摄与影视广告制作，全流程制片统筹，交付可传播的品牌影像。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#111827;
+  --ink-soft:#374151;
+  --muted:#6b7280;
+  --line:#e2e6ee;
+  --paper:#f7f8fc;
+  --card:#ffffff;
+  --brand:#1d4ed8;
+  --brand-deep:#16308a;
+  --accent:#c2410c;
+  --accent-soft:#fff1e8;
+  --ok:#0f766e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(17,24,39,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink-soft);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid rgba(29,78,216,.55);outline-offset:2px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:4.2rem;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.3px;display:flex;align-items:center;gap:.55rem;text-decoration:none}
+.logo:hover{text-decoration:none}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),#3b82f6 60%,var(--accent));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{margin-left:auto;display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;color:var(--ink);cursor:pointer}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef2ff;color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:#eef2ff;color:var(--brand-deep);font-weight:600}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(155deg,#122255 0%,#1d4ed8 48%,#0e7490 100%);color:#e9eefb}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 15%,rgba(255,255,255,.16),transparent 70%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero h1{color:#fff}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#fff;padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.6px;margin-bottom:1rem}
+.hero p.lead{color:#dbe6ff;font-size:1.03rem;max-width:34rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;text-align:center}
+.btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(10,20,60,.22)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-deep);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(3,10,35,.4);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.9rem;list-style:none;padding:0}
+.hero-stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c9d8ff}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .kicker{display:inline-block;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.2rem .8rem;font-size:.78rem;font-weight:700;letter-spacing:.5px;margin-bottom:.7rem}
+.section-head p{color:var(--muted);margin:0}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* services grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:0 2px 10px rgba(17,24,39,.04);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d3f5}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.7rem}
+.tagline{font-size:.78rem;color:var(--brand-deep);background:#eef2ff;border-radius:999px;padding:.15rem .65rem;display:inline-block;font-weight:600}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#e8edf9}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.05)}
+
+/* works filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{width:14rem;max-width:60vw;padding:.5rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;font-family:inherit;background:#fff}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,78,216,.15)}
+.work{display:none}
+.work.show{display:block}
+.work-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:.5rem}
+.work-like{display:flex;align-items:center;gap:.6rem;margin-top:.85rem;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{background:#f3f5fb;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;font-family:inherit}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:#eef2ff;color:var(--brand-deep);border-color:#b9c8f7;font-weight:600}
+.fav-btn.on{background:var(--accent-soft);color:var(--accent);border-color:#f3c3a5;font-weight:600}
+
+/* process */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;list-style:none;padding:0;margin:0}
+.steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem 1.1rem;transition:transform .2s,box-shadow .2s}
+.steps li:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.steps li::before{counter-increment:step;content:"0" counter(step);display:block;font-weight:800;font-size:1.05rem;color:var(--brand);margin-bottom:.4rem}
+.steps h3{font-size:1.02rem}
+.steps p{font-size:.9rem;margin:0}
+
+/* editorial list */
+.editorial{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.article-list li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s}
+.article-list li:hover{border-color:#c7d3f5;box-shadow:var(--shadow)}
+.article-list h3{font-size:1.03rem;margin-bottom:.35rem}
+.article-list time,.article-list .src{font-size:.78rem;color:var(--muted)}
+.article-list p{font-size:.92rem;margin:.5rem 0 .6rem}
+.side-panel{background:linear-gradient(170deg,#122255,#1d4ed8);color:#dbe6ff;border-radius:var(--radius);padding:1.4rem;position:sticky;top:5.2rem}
+.side-panel h3{color:#fff}
+.side-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;font-size:.9rem}
+.side-panel li{background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem .75rem;border:1px solid rgba(255,255,255,.18)}
+.side-panel .mini{font-size:.8rem;color:#b9cbfa;display:block;margin-top:.2rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:52rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:#b9c8f7;box-shadow:0 6px 18px rgba(17,24,39,.05)}
+.faq summary{cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--ink);font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.15rem;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{font-size:.92rem;color:var(--ink-soft);padding:0 0 .9rem;border-top:1px dashed var(--line);margin-top:0}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.contact-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.contact-card li{font-size:.94rem}
+.contact-card li strong{color:var(--ink);display:inline-block;min-width:5.2em}
+.form-field{margin-bottom:.9rem}
+.form-field label{display:block;font-size:.85rem;color:var(--ink);margin-bottom:.3rem;font-weight:600}
+.form-field input,.form-field textarea,.form-field select{width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink)}
+.form-field textarea{min-height:6rem;resize:vertical}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(29,78,216,.15)}
+.form-note{font-size:.8rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#0b1424;color:#b8c4dd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#b8c4dd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#8ea0c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#0b1424;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:0 10px 24px rgba(29,78,216,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.modal{position:fixed;inset:0;background:rgba(8,15,30,.55);display:none;place-items:center;z-index:95;padding:1.2rem}
+.modal.open{display:grid}
+.modal-inner{background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto}
+.modal-inner h3{margin-bottom:.6rem}
+.modal-close{float:right;background:#f3f5fb;border:1px solid var(--line);border-radius:9px;width:2rem;height:2rem;cursor:pointer;color:var(--ink);font-size:1rem;line-height:1}
+.modal-close:hover{background:#e6ebf7}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .editorial{grid-template-columns:1fr}
+  .side-panel{position:static}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;margin-left:0;display:none;padding-bottom:.7rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .contact-grid,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;max-width:none}
+  .steps{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero h1{letter-spacing:0}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"9i制片厂制片传媒",
+  "alternateName":"9i制片厂",
+  "url":"https://www.9i-production.example/",
+  "logo":"https://www.9i-production.example/assets/logo.png",
+  "description":"9i制片厂制片传媒专注短片拍摄与影视广告制作，提供创意脚本、导演组搭建、现场制片、后期剪辑调色的全流程制片统筹服务。",
+  "foundingDate":"2016",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"上海",
+    "addressRegion":"上海市",
+    "addressCountry":"CN"
+  },
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"+86-21-5860-9120",
+    "contactType":"商务合作",
+    "email":"hello@9i-production.example"
+  },
+  "knowsAbout":["短片拍摄","影视广告制作","制片统筹","导演组搭建","后期剪辑调色"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9i制片厂制片传媒 首页">
+      <span class="logo-mark" aria-hidden="true">9i</span>
+      <span>9i制片厂制片传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">制片服务</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">短片拍摄 · 影视广告 · 制片统筹</span>
+        <h1 id="heroTitle">9i制片厂制片传媒：把创意变成可交付的影像</h1>
+        <p class="lead">9i制片厂制片传媒是一支以制片统筹为核心的影像制作团队，业务覆盖品牌短片拍摄、影视广告制作、纪录片跟拍与新媒体内容批量生产。我们相信好的作品从来不只靠灵感，更靠严谨的制片传媒流程，让每一次拍摄在预算、周期与品质之间取得平衡。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取拍摄方案</a>
+          <a class="btn btn-ghost" href="#works">查看精选作品</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>420+</strong><span>累计交付影像项目</span></li>
+          <li><strong>9年</strong><span>一线拍摄与制片经验</span></li>
+          <li><strong>36h</strong><span>常规项目初剪回传</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="9i制片厂制片传媒在影棚内进行品牌短片拍摄，摄影机与灯光组协同作业" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制片服务</span>
+        <h2 id="servicesTitle">从创意脚本到成片交付的全流程制片传媒服务</h2>
+        <p>9i制片厂制片传媒把一次拍摄拆解为可管理、可追踪的模块。无论是一条三十秒的品牌广告片，还是一整季的新媒体短视频，我们都能按照同样的标准完成制片统筹。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="9i制片厂短片拍摄现场，导演与摄影指导确认分镜" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">短片拍摄</span>
+          <h3>品牌短片与微电影</h3>
+          <p>从故事梗概、分镜脚本到演员选定，9i制片厂制片传媒负责短片的完整落地。我们擅长在有限时长里建立情绪线索，让品牌信息自然落在观众记忆点上。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="影视广告制作棚拍现场，摄影棚灯光打过产品表面" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">影视广告</span>
+          <h3>广告片与产品视觉</h3>
+          <p>产品广告要求精确的光影与节奏。我们的制片传媒团队会提前完成参考片、镜头表与棚拍排期，把客户想要的质感拆成可执行的拍摄清单。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="9i制片厂外景拍摄团队在城市街头架设摄影机" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">现场制片</span>
+          <h3>外景统筹与拍摄保障</h3>
+          <p>外景拍摄最小的意外也会拖慢整体进度。制片传媒团队负责勘景、报批、设备申报、群演调度与应急预案，让现场每个环节都有明确负责人。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="后期剪辑室内调色台，剪辑师处理短片素材" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">后期制作</span>
+          <h3>剪辑、调色与声音设计</h3>
+          <p>剪辑决定信息密度，调色决定情绪温度。9i制片厂制片传媒的后期流程包含粗剪、精剪、特效包装、调色与混音，交付多版本尺寸适配不同平台投放。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="制片传媒团队在会议室讨论脚本与镜头表" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">创意策划</span>
+          <h3>脚本撰写与分镜设计</h3>
+          <p>拍摄前的内容策划往往决定成片上限。我们提供创意提案、脚本撰写与动态分镜，帮助品牌在开机之前就看清最终影像的样子。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=700&q=70" alt="9i制片厂制片传媒工作人员检查拍摄设备与电池" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">制片统筹</span>
+          <h3>预算管理与排期协同</h3>
+          <p>制片传媒的核心是取舍。我们以清晰的预算表、排期表与日报制度，让客户随时知道项目走到哪一步、下一步做什么，减少沟通成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="bg-white" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选作品</span>
+        <h2 id="worksTitle">9i制片厂制片传媒近期项目与国际影视动态</h2>
+        <p>以下项目涵盖快消、汽车、科技与文旅四类客户。可按类型筛选，也可以直接搜索片名或客户名称查看。点击点赞与收藏可以记录你的偏好。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="short">短片拍摄</button>
+        <button class="chip" data-filter="ad">影视广告</button>
+        <button class="chip" data-filter="doc">纪实跟拍</button>
+        <button class="chip" data-filter="series">系列内容</button>
+        <div class="search-box">
+          <label class="skip" for="workSearch">搜索作品</label>
+          <input type="search" id="workSearch" placeholder="搜索片名 / 客户 / 关键词" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work show" data-type="short" data-key="晨雾 城市 短片 微电影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=700&q=70" alt="短片《晨雾之上》拍摄画面，清晨城市街景与行人剪影" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">短片拍摄</span>
+          <h3>《晨雾之上》城市叙事短片</h3>
+          <p>为本地独立咖啡品牌拍摄的六分钟短片，以清晨街道为舞台，讲述普通上班族与一杯咖啡之间的日常默契。制片传媒团队完成勘景、演员遴选与三个清晨的连续抢光拍摄。</p>
+          <div class="work-meta"><span>时长 6′12″</span><span>城市外景</span><span>2026 春季</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="128">♥ 喜欢 128</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work show" data-type="ad" data-key="新能源汽车 广告片 棚拍 产品">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=70" alt="新能源汽车广告片拍摄现场，车身反光板与摄影机轨道" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">影视广告</span>
+          <h3>新能源车型 30 秒广告片</h3>
+          <p>棚拍与实景结合的产品广告，用连续运镜展示车身线条与座舱细节。9i制片厂制片传媒负责灯光阵列搭建、车辆调度与三组机位同步拍摄。</p>
+          <div class="work-meta"><span>时长 30″</span><span>棚拍 + 实景</span><span>2026 夏季</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="246">♥ 喜欢 246</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work show" data-type="doc" data-key="手艺人 纪实 跟拍 纪录片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="纪实跟拍项目，手工艺人在工作台前专注打磨器物" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">纪实跟拍</span>
+          <h3>《手上有光》匠人纪实系列</h3>
+          <p>深入四座城市记录五位手艺人的工作日常，以自然光与长镜头保留现场质感。制片传媒团队在十天拍摄期内完成跨城转场与素材分级备份。</p>
+          <div class="work-meta"><span>单集 8′</span><span>跨城跟拍</span><span>2026 夏季</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="97">♥ 喜欢 97</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work show" data-type="series" data-key="科技 发布会 系列 短视频">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="科技产品发布会短片拍摄，舞台屏幕与人像特写" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">系列内容</span>
+          <h3>科技品牌十二条季度短片</h3>
+          <p>以季度为单位批量生产的产品短片，统一视觉语言与音乐体系，适配发布会大屏与社交媒体竖屏两种版本，制片传媒全程负责排期与版本管理。</p>
+          <div class="work-meta"><span>12 条</span><span>横竖双版本</span><span>2026 全年</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="183">♥ 喜欢 183</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work show" data-type="ad" data-key="快消 饮品 广告 视觉">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="饮品广告片棚拍，高速摄影捕捉液体飞溅瞬间" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">影视广告</span>
+          <h3>气泡饮品高速摄影广告</h3>
+          <p>利用高速摄影捕捉冰水与气泡的瞬间形态，为品牌提供可在门店与投屏场景循环播放的视觉素材。9i制片厂制片传媒统筹了摄影棚温控与道具复现。</p>
+          <div class="work-meta"><span>时长 15″</span><span>高速摄影</span><span>2026 秋季</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="154">♥ 喜欢 154</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card work show" data-type="short" data-key="文旅 城市 宣传片 航拍">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="城市文旅宣传片航拍视角，河流与桥梁在晨光中延伸" width="700" height="438" loading="lazy"></div>
+          <span class="tagline">短片拍摄</span>
+          <h3>滨江城市文旅短片</h3>
+          <p>以人物为线索串联滨江步道、老厂房与新地标，兼顾航拍与地面跟拍。制片传媒团队完成空域报备、多机位同步与后期双版本调色。</p>
+          <div class="work-meta"><span>时长 3′40″</span><span>航拍 + 跟拍</span><span>2026 秋季</span></div>
+          <div class="work-like">
+            <button class="like-btn" data-count="211">♥ 喜欢 211</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-copy="https://www.9i-production.example/#works">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="form-note" id="emptyHint" hidden>没有匹配的作品，请尝试换个关键词。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制作流程</span>
+        <h2 id="processTitle">四个阶段，让制片传媒真正可控</h2>
+        <p>9i制片厂制片传媒把项目拆成四个可验收的阶段。每个阶段结束都会有明确的交付物与确认节点，避免信息在流转中失真。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>需求对齐</h3>
+          <p>明确传播目标、使用场景与投放渠道，输出一页式创意简报，作为后续所有决策的基准。</p>
+        </li>
+        <li>
+          <h3>方案与预算</h3>
+          <p>提供创意方向、分镜草案与两档预算选项，配合排期表确认拍摄日期、人员配置与场地资源。</p>
+        </li>
+        <li>
+          <h3>拍摄执行</h3>
+          <p>开机前完成勘景与技术彩排，拍摄期实行日报制度，每日回传素材校验与次日计划。</p>
+        </li>
+        <li>
+          <h3>后期交付</h3>
+          <p>按粗剪、精剪、调色三轮回传，交付成片、竖版切条与素材备份，附带使用说明文档。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" class="bg-white" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">行业观察</span>
+        <h2 id="newsTitle">制片传媒现场笔记与近期影视资讯</h2>
+        <p>我们整理的现场经验与项目动态，帮助品牌方在开拍前理解影像制作的常见问题。</p>
+      </div>
+      <div class="editorial">
+        <ul class="article-list">
+          <li>
+            <h3>短视频竖版构图的三个现场技巧</h3>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <p>竖版不是横版的裁切，而是重新设计的信息结构。拍摄时预留安全区、调整主体高度、单独设计字幕位置，能显著提升手机端观看体验，也让一条素材同时适配多个平台。</p>
+          </li>
+          <li>
+            <h3>外景拍摄的天气预案要写到哪一层</h3>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <p>很多项目把天气当作运气，其实它属于制片传媒的基础工作。备选拍摄日、可替换镜头、遮雨棚与设备防潮方案，应在前一天完成最终确认并落到人员分工表上。</p>
+          </li>
+          <li>
+            <h3>品牌广告片的预算分配逻辑</h3>
+            <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+            <p>灯光、场地、演员与后期往往此消彼长。我们的经验是优先保证核心镜头的影像质量，把展示性镜头压缩数量、提高效率，用更少的镜头讲更清楚的一件事。</p>
+          </li>
+          <li>
+            <h3>影视广告节季回顾与创作趋势</h3>
+            <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+            <p>今年多个广告节获奖作品集中在真实人物与轻量叙事，技术炫技的比重下降。对于制片传媒而言，这意味着前期沟通与真实场景调度能力变得比设备清单更重要。</p>
+          </li>
+          <li>
+            <h3>纪录片跟拍的素材管理方式</h3>
+            <time datetime="2026-09-21">2026 年 9 月 21 日</time>
+            <p>长时间跟拍最怕素材混乱。采用二级备份、按场次命名、每日整理粗选时间线，可以在剪辑阶段节省大量检索时间，也方便客户中期审片。</p>
+          </li>
+        </ul>
+        <aside class="side-panel" aria-label="制片传媒贴士">
+          <h3>开机前检查清单</h3>
+          <ul>
+            <li>分镜表与拍摄顺序<span class="mini">按光照条件而非场次排序</span></li>
+            <li>通告单与联系人<span class="mini">每个岗位一对一确认</span></li>
+            <li>备用设备与耗材<span class="mini">电池、存储卡、保险</span></li>
+            <li>版权与肖像授权<span class="mini">演员、音乐、字体</span></li>
+            <li>应急联系人<span class="mini">场地、医疗、交通</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于9i制片厂制片传媒的常见疑问</h2>
+        <p>点击问题即可展开答案。如果仍不清楚，欢迎直接联系我们的制片统筹。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一条品牌短片通常需要多长制作周期？</summary>
+          <div class="answer">常规短片项目从需求对齐到成片交付约三到五周。其中创意与脚本一周，筹备与勘景一周，拍摄一到两天，后期与修改一到两周。若涉及多地拍摄或复杂特效，周期会相应延长。</div>
+        </details>
+        <details>
+          <summary>制片传媒会不会介入创意方向？</summary>
+          <div class="answer">会。9i制片厂制片传媒在项目初期就参与创意讨论，从可执行性、预算与排期角度提出建议，避免出现创意很漂亮但无法落地的情况，让创意与制作形成闭环。</div>
+        </details>
+        <details>
+          <summary>拍摄脚本和分镜属于交付物吗？</summary>
+          <div class="answer">属于。脚本、分镜草案、通告单、拍摄日报与成片素材清单都会归档交付，方便品牌方后续二次剪辑或复用素材。</div>
+        </details>
+        <details>
+          <summary>成片可以交付哪些版本？</summary>
+          <div class="answer">默认交付横版高清成片，可按需要提供竖版切条、15 秒精简版、无字幕版与静帧图片，并附赠原始素材分级备份。</div>
+        </details>
+        <details>
+          <summary>异地拍摄如何控制成本？</summary>
+          <div class="answer">我们会先估算人员差旅、设备运输与场地费用，再对比本地资源与异地取景的收益。只有在画面价值明确时，才建议安排跨城拍摄。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="bg-white" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">联系合作</span>
+        <h2 id="contactTitle">告诉我们你的拍摄目标</h2>
+        <p>留下需求，9i制片厂制片传媒的制片统筹会在一个工作日内回复，并提供初步方案与预算区间。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>直接联系</h3>
+          <ul>
+            <li><strong>商务邮箱</strong>hello@9i-production.example</li>
+            <li><strong>片场电话</strong>+86-21-5860-9120</li>
+            <li><strong>项目基地</strong>上海市静安区影像产业园 3 号楼</li>
+            <li><strong>服务时间</strong>周一至周六 09:30–19:00</li>
+            <li><strong>合作城市</strong>上海、杭州、成都、北京</li>
+          </ul>
+          <p class="form-note">常规开机档期需提前两周确认，节假日项目建议提前三周沟通。</p>
+        </div>
+        <form class="contact-card" id="inquiryForm" novalidate>
+          <h3>需求表单</h3>
+          <div class="form-field">
+            <label for="fName">称呼</label>
+            <input type="text" id="fName" name="name" placeholder="例如：王先生 / 林女士" required>
+          </div>
+          <div class="form-field">
+            <label for="fType">项目类型</label>
+            <select id="fType" name="type">
+              <option>品牌短片拍摄</option>
+              <option>影视广告制作</option>
+              <option>纪实跟拍</option>
+              <option>系列内容批量生产</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="fMsg">需求描述</label>
+            <textarea id="fMsg" name="msg" placeholder="例如：期望时长、使用场景、预算区间与计划开机时间"></textarea>
+          </div>
+          <button type="submit" class="btn btn-solid">提交需求</button>
+          <p class="form-note" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>9i制片厂制片传媒</h4>
+        <p>专注短片拍摄、影视广告制作与制片传媒统筹，用清晰的流程保障每一次创作落地。品牌影像，交付为荣。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#services">制片服务</a></li>
+          <li><a href="#works">精选作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#news">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词与服务</h4>
+        <ul>
+          <li>短片拍摄制作</li>
+          <li>影视广告制作</li>
+          <li>制片传媒统筹</li>
+          <li>后期剪辑调色</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9i制片厂制片传媒 版权所有</span>
+      <span>沪ICP备示例号 · 影像制作与制片传媒服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">项目提示</h3>
+    <p id="modalBody">这里是项目说明内容。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function syncNav(){
+    var pos = window.scrollY + 120, cur = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + cur){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  // Toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 模态框
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 作品筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var typeOk = currentFilter === 'all' || w.dataset.type === currentFilter;
+      var keyOk = !q || (w.dataset.key + ' ' + w.textContent).toLowerCase().indexOf(q) > -1;
+      if(typeOk && keyOk){ w.classList.add('show'); shown++; }
+      else { w.classList.remove('show'); }
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞、收藏、复制
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '♥ 喜欢 ' + base;
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '♥ 喜欢 ' + (base + 1);
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var url = btn.dataset.copy;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制'); }catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 表单反馈
+  var form = document.getElementById('inquiryForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    if(!name){
+      formMsg.textContent = '请先填写称呼，方便我们回电。';
+      formMsg.style.color = '#c2410c';
+      return;
+    }
+    formMsg.textContent = '已收到「' + name + '」的需求，制片统筹将在一个工作日内联系你。';
+    formMsg.style.color = '#0f766e';
+    form.reset();
+    openModal('提交成功', '你的需求已进入排期沟通队列。如需加急，请直接致电片场电话 +86-21-5860-9120。');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                </html>
